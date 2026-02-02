@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace KsiazkaKonsola4d
 {
-    internal class Strona
+    public class Strona
     {
         public string trescStrony;
         public uint numerStrony;
